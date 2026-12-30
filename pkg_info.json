@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Sscrofa.UCSC.susScr3.refGene_3.12.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Sscrofa.UCSC.susScr3.refGene",
+  "source_ver": "src/contrib/TxDb.Sscrofa.UCSC.susScr3.refGene_3.12.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Sscrofa.UCSC.susScr3.refGene_3.12.0.tar.gz",
+  "version": "3.12.0"
+}
